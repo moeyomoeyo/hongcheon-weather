@@ -1,7 +1,7 @@
 {
  "location": "홍천군, 강원도",
  "source": "Open-Meteo (예보 16일 + 2015~2025 평년값)",
- "updatedAt": "2026-11-30T12:57+09:00",
+ "updatedAt": "2026-12-01T20:30+09:00",
  "months": [
   {
    "key": "2026-10",
@@ -499,11 +499,11 @@
     },
     {
      "day": 30,
-     "desc": "약간 흐림",
-     "hi": 12,
-     "lo": -2,
-     "pop": 39,
-     "historical": false
+     "desc": "평년값",
+     "hi": 5,
+     "lo": -4,
+     "pop": 27,
+     "historical": true
     }
    ]
   }
